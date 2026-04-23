@@ -1,0 +1,129 @@
+{
+  "requirements": [
+    {
+      "id": "BWA-1",
+      "client": "Sajima",
+      "role": "Assistant Vice President",
+      "source": "Client",
+      "priority": "High",
+      "status": "Open",
+      "recruiter": "Sneha",
+      "date": "2026-04-23",
+      "notes": ""
+    },
+    {
+      "id": "GMPL-74",
+      "client": "Umangi",
+      "role": "Hr manager",
+      "source": "Shortlister",
+      "priority": "Medium",
+      "status": "Open",
+      "recruiter": "Sneha",
+      "date": "2026-04-23",
+      "notes": ""
+    }
+  ],
+  "shortlist": [],
+  "calling": [
+    {
+      "id": "1",
+      "jobCode": "BWA-1",
+      "totalCalls": 50,
+      "pending": 30,
+      "wrm": 20,
+      "notInterested": 10,
+      "recruiter": "Sneha",
+      "date": "2026-04-23"
+    },
+    {
+      "id": "74",
+      "jobCode": "GMPL-74",
+      "totalCalls": 50,
+      "pending": 25,
+      "wrm": 1,
+      "notInterested": 30,
+      "recruiter": "Sneha",
+      "date": "2026-04-23"
+    }
+  ],
+  "cvs": [
+    {
+      "id": "1",
+      "jobCode": "BWA-1",
+      "candidate": "DEV",
+      "submittedDate": "2026-04-23",
+      "clientFeedback": "Feedback received",
+      "followUp": "Completed",
+      "recruiter": "Sneha"
+    }
+  ],
+  "interviews": [
+    {
+      "id": "REFG",
+      "jobCode": "BWA-1",
+      "candidate": "Dev",
+      "phone": "6352568886",
+      "email": "devpadia1995@gmail.com",
+      "date": "2026-04-23",
+      "time": "10 : 00 AM",
+      "mode": "In-Person",
+      "recruiter": "Sneha"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "REFG",
+      "jobCode": "BWA-1",
+      "candidate": "Dev",
+      "feedbackReceived": "Yes",
+      "status": "Shortlisted",
+      "notes": "...",
+      "recruiter": "Sneha",
+      "date": "2026-04-23"
+    },
+    {
+      "id": "REFH",
+      "jobCode": "BWA-1",
+      "candidate": "Prashant",
+      "feedbackReceived": "Yes",
+      "status": "On Hold",
+      "notes": "",
+      "recruiter": "Sneha",
+      "date": "2026-04-23"
+    },
+    {
+      "id": "REFJ",
+      "jobCode": "BWA-1",
+      "candidate": "Umangi",
+      "feedbackReceived": "Yes",
+      "status": "Rejected",
+      "notes": "",
+      "recruiter": "Sneha",
+      "date": "2026-04-23"
+    }
+  ],
+  "offers": [
+    {
+      "id": "REFG",
+      "jobCode": "BWA-1",
+      "candidate": "Dev",
+      "joiningDate": "2026-04-23",
+      "offeredCTC": "500000",
+      "offerStatus": "Declined",
+      "recruiter": "Sneha",
+      "date": "2026-04-23"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "REFGJ",
+      "jobCode": "BWA-1",
+      "candidate": "Dev",
+      "amount": "500000",
+      "paymentStatus": "Partially Paid",
+      "paymentDate": "2026-04-23",
+      "recruiter": "Sneha",
+      "notes": ""
+    }
+  ]
+}
